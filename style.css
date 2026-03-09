@@ -1,0 +1,35 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 5px;
+    color: black;
+}
+
+.cabecalho {
+    background-color: rgb(93, 93, 212);
+    border-radius: 5px;
+    padding: 20px;
+    color: white;
+}
+
+.titulocabecalho {
+    text-align: center;
+    margin-top: 0;
+}
+
+.linkscabecalho {
+    text-align: center;
+}
+
+.linkscabecalho h2 {
+    display: inline-block;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 5px 15px;
+    margin: 5px;
+    font-size: 16px; 
+}
+.icone-titulo {
+    width: 50px; 
+    vertical-align: middle;
+    margin-right: 15px; 
+}
